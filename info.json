@@ -1,0 +1,13 @@
+{
+    "name": "Space-Warfare-NPC-Template",
+    "version": "0.1.0",
+    "title": "Space Warfare NPC Template",
+    "author": "studla_2",
+    "factorio_version": "2.1",
+    "dependencies":
+    [
+    "Space-Warfare"
+    ],
+    "space_travel_required": true,
+    "description": "This mod contains a template space platform and faction that can be used as the basis for addon mods for Space Warfare."
+}
