@@ -1,5 +1,5 @@
 
---Function for spawning space platfroms.
+--Function for spawning space platforms.
 --You dont have to use this if you dont want to, but I already did most of the work for you. If you want to make your own, search for the functions "pve_spawn_ship" and "build_ship" in the control.lua file of the Space Warfare mod and use that as a reference.
 --You can specify location, the space platforms name, how many space platforms to spawn, whether or not the spawning should be affected by the spawning multiplier, the variant, and bind_variant_attributes.
 --space_location is a string or nil. If space_location is nil a random location in the inner solar system will be chosen.
@@ -13,7 +13,7 @@ local function spawn_ship(spawn)
     if prototypes.mod_data[storage.NPC_force.name].data[spawn.name] == nil then return end
     if spawn.amount == nil then spawn.amount = 1 end
     local amount
-    if spawn.use_multiplier == true then
+    if spawn.use_multiplier ~= false then
         amount = math.ceil(num*storage.spawn_multiplier)
     else
         amount = spawn.num
